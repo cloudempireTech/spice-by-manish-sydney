@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catering Quote Builder | Spice By Manish Parramatta</title>
+  <meta name="description" content="Request a customized Sydney catering quote with guest count, event date, venue address, and dish selections straight to +61 449 881 068.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link"><img src="assets/images/logo_ig.jpg" alt="Spice By Manish" class="brand-logo"><div class="brand-text"><span class="brand-name">Spice By Manish</span><span class="brand-sub">North Parramatta &bull; Sydney Catering</span></div></a>
+      <nav class="nav-desktop"><a href="index.html">Home</a><a href="menu.html">Catering Menu</a><a href="catering.html" class="active">Get Quote</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+      <div class="header-actions">
+        <div class="social-circle-icons"><a href="https://www.instagram.com/Spice_by_manish/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="https://wa.me/61449881068" target="_blank" rel="noopener" class="social-circle" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg></a></div>
+        <a href="catering.html" class="btn-cta-pill">Book Catering &#8599;</a>
+        <button id="hamburgerBtn" class="hamburger-btn" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer">
+    <nav class="mobile-nav-list"><a href="index.html"><span>Home</span><span>&#8594;</span></a><a href="menu.html"><span>Full Catering Menu</span><span>&#8594;</span></a><a href="catering.html" class="active"><span>Event Quote Form</span><span>&#8594;</span></a><a href="gallery.html"><span>Food Gallery</span><span>&#8594;</span></a><a href="contact.html"><span>Parramatta Contact</span><span>&#8594;</span></a></nav>
+    <div class="mobile-drawer-footer"><a href="https://wa.me/61449881068" target="_blank" rel="noopener" class="btn-hero-primary">WhatsApp 0449 881 068</a></div>
+  </div>
+
+  <main>
+    <section class="page-banner">
+      <div class="hero-badge"><span class="live-beacon"></span><span>Direct Parramatta Kitchen Quote</span></div>
+      <h1>Catering Quote Builder</h1>
+      <p>Select your event guest count, Sydney venue, and preferred courses — routed directly to WhatsApp +61 449 881 068.</p>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="contact-form-card glide-in">
+            <h2>Event &amp; Menu Brief</h2>
+            <p class="section-desc">Minimum 20 guests per catering booking across Greater Sydney.</p>
+            <form id="cateringQuoteForm">
+              <div class="form-grid">
+                <div class="form-group"><label for="catName">Host / Company Name</label><input id="catName" type="text" placeholder="e.g. Rohan &amp; Priya" required></div>
+                <div class="form-group"><label for="catGuests">Guest Count (20+ Min)</label><input id="catGuests" type="text" placeholder="e.g. 50 Guests" required></div>
+                <div class="form-group"><label for="catDate">Event Date &amp; Serving Time</label><input id="catDate" type="text" placeholder="e.g. Sunday Dec 20, 1 PM" required></div>
+                <div class="form-group"><label for="catVenue">Venue Suburb / Hall</label><input id="catVenue" type="text" placeholder="e.g. Parramatta / Strathfield / Home" required></div>
+                <div class="form-group full">
+                  <label for="catType">Occasion Type</label>
+                  <select id="catType">
+                    <option value="Birthday Party">Birthday Party</option>
+                    <option value="Corporate &amp; Office Lunch">Corporate &amp; Office Catering</option>
+                    <option value="Family / Private Event">Family &amp; Private Event</option>
+                    <option value="Religious &amp; Cultural Celebration">Religious &amp; Cultural Event</option>
+                    <option value="Wedding / Pre-Wedding Function">Wedding &amp; Special Occasion</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label>Preferred Menu Courses</label>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.9rem; padding-top:0.35rem;">
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="dish" value="Veg Samosa & Paneer Tikka" style="width:auto;" checked> Samosa &amp; Paneer Tikka</label>
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="dish" value="Malai Chicken & Seekh Kebab" style="width:auto;"> Malai Chicken &amp; Kebab</label>
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="dish" value="Butter Chicken, Biryanis & Naan" style="width:auto;" checked> Curries, Biryani &amp; Naan</label>
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="dish" value="Rasmalai & Double Ka Meetha" style="width:auto;"> Rasmalai &amp; Sweets</label>
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="btn-form-submit">
+                <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg>
+                Send Catering Quote on WhatsApp
+              </button>
+            </form>
+          </div>
+          <aside class="info-panel glide-in">
+            <img src="assets/images/r99_ig_06.jpg" alt="Spice By Manish buffet service">
+            <div class="info-panel-body">
+              <h3>Kitchen Address &amp; Direct Line</h3>
+              <ul class="check-list">
+                <li>93 George Street, North Parramatta NSW 2150</li>
+                <li>Mobile / WhatsApp: +61 449 881 068</li>
+                <li>Email: manishmalhotra80@gmail.com</li>
+              </ul>
+              <a href="tel:+61449881068" class="btn-cta-pill">Call 0449 881 068</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="brand-link"><img src="assets/images/logo_ig.jpg" alt="Spice By Manish" class="brand-logo"><div class="brand-text"><span class="brand-name" style="color:#fde68a;">Spice By Manish</span><span class="brand-sub" style="color:#fed7aa;">North Parramatta, NSW</span></div></div></div>
+      <div class="footer-col"><h4>Navigation</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Catering Menu</a></li><li><a href="catering.html">Get Quote</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Enquiries</h4><ul class="footer-links"><li><a href="https://wa.me/61449881068" target="_blank" rel="noopener">WhatsApp +61 449 881 068</a></li><li><a href="mailto:manishmalhotra80@gmail.com">manishmalhotra80@gmail.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Spice By Manish</span><span>Parramatta, Sydney NSW</span></div>
+  </footer>
+  <a href="https://wa.me/61449881068" target="_blank" rel="noopener" class="floating-wa-btn" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg></a>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
